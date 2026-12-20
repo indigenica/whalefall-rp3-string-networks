@@ -1,4 +1,4 @@
-\documentclass[prd,twocolumn,superscriptaddress,nofootinbib,amsmath,amssymb]{revtex4-2}
+\documentclass[aps,prd,twocolumn,superscriptaddress,nofootinbib,amsmath,amssymb]{revtex4-2}
 % Physical Review D (network paper).  Build: latexmk -pdf main.tex  (needs revtex4-2 and apsrev4-2: texlive-publishers)
 \usepackage[utf8]{inputenc}
 \usepackage{graphicx}
@@ -25,7 +25,7 @@
 \author{Jose Bautista\,\orcidlink{0009-0001-6655-4028}}
 \email{jozebautista@gmail.com}
 \affiliation{Independent researcher}
-\date{November 26, 2026}
+\date{December 20, 2026}
 
 \begin{abstract}
 We simulate networks of global $\Ztwo$ strings whose vacuum manifold is $\RP\simeq{\rm SO}(3)$, produced by a real symmetric-tensor order parameter, and compare them with U(1) axion-string networks evolved in the same code, with the same Goldstone decay constant and core mass, at $576^3$ (U(1) control also at $768^3$, where it passes preregistered scaling gates).
@@ -140,7 +140,7 @@ The growth of sparse networks is therefore consistent with an approach from belo
 
 \subsection{The massive-bath systematic}
 
-Dense starts emit more than sparse ones ($\times1.85$ for $\RP$, $\times1.52$ for U(1)), with a harder spectrum ($q_{\RP}(\ell=5)=0.74\pm0.07$ against $1.03\pm0.12$ with our default convention, though with two dense seeds this difference is convention dependent, \S\ref{sec:results}), and end the window with a $20$--$29\%$ larger ratio of massive to Goldstone energy outside the cores.
+Dense starts emit more than sparse ones ($\times1.85$ for $\RP$, $\times1.52$ for U(1)), with a harder spectrum ($q_{\RP}(\ell=5)=0.74\pm0.07$ against $1.03\pm0.12$ with our default convention, though with two dense seeds this difference is convention dependent, \S\ref{sec:drained}), and end the window with a $20$--$29\%$ larger ratio of massive to Goldstone energy outside the cores.
 Since the density is the same, the excess is unlikely to come from the strings, and two independent tests (below) attribute it to the bath.
 The simplest reading is that the initial state leaves a bath of massive radiation that keeps converting into Goldstones inside the window, and that the kinetic estimator counts this conversion as emission.
 
@@ -167,6 +167,7 @@ The systematic affects the kinetic estimator whenever a massive bath is still co
 \end{figure*}
 
 \subsection{Emission and spectrum with the initial bath drained}
+\label{sec:drained}
 
 With the bath drained (six $\RP$ and four U(1) seeds, $576^3$),
 \begin{align}
@@ -202,10 +203,10 @@ In $\RP$ the bath share fades within our window, but in U(1) we see no significa
 It is distinct from the contribution of the string fields themselves to the commonly used axion number-density measure, about $30\%$ in large U(1) simulations~\cite{Correia2025spectrum}: the bath is free massive radiation away from the strings.
 
 \paragraph{Outlook: the string--wall collapse.}
-With an explicit symmetry-breaking mass the same code also follows the collapse of the string--wall network. A preliminary measurement, reported separately and not part of the analysis validated here (four networks per model at $512^3$, not independently audited), finds that $\RP$ and U(1) leave the same soft Goldstone population per unit string energy, within a ratio of $1.07$, so the denser $\RP$ network yields more quanta only because it has more strings; the collapse and its extrapolation are reported in Ref.~\cite{whalefall_repo}.
+With an explicit symmetry-breaking mass the same code also follows the collapse of the string--wall network. A preliminary measurement, reported separately and not part of the analysis validated here (four networks per model at $512^3$; the $\RP$ collapse analysis was re-checked by an independent re-implementation, while the U(1) control and the networks themselves were not audited), finds that $\RP$ and U(1) leave the same soft Goldstone population per unit string energy, within a ratio of $1.07$, so the denser $\RP$ network yields more quanta only because it has more strings; the collapse and its extrapolation are reported in Ref.~\cite{whalefall_repo}.
 
 \paragraph{Limitations.}
-(i) The $\RP$ runs reach $\ell=5.66$; nothing here extrapolates to cosmological $\ell\approx70$.
+(i) The $\RP$ runs reach $\ell=5.66$; nothing here extrapolates to cosmological $\ell\approx80$--$90$.
 (ii) The drain acts on the network: the drained and undrained $\Rxi$ agree to $0.6\%$, but in the preregistered drain test doubling its rate lowers $\Rxi$ by $5.6\pm1.5\%$, while the emission ratio moves by $1.8\pm1.0\%$ because both models respond alike; the emission per unit string length, $\RG/\Rxi$, therefore moves by about $8\%$, and the $13\%$ agreement with U(1) quoted above carries this drain dependence.
 (iii) The exchange $X$ is quantitative only for U(1).
 (iv) The slope $q$ depends on the convention for the fitting window and on the type of fit, as shown above.

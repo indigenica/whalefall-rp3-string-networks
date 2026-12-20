@@ -231,7 +231,7 @@ ROWS = [
     ("§4", "limitation (ii): the per-length agreement", (P(per_len),), r"and the ${}\%$ agreement with U(1) quoted above", "U10B"),
     ("§4", "U19b: RP3/U(1) soft yield per string energy (perspective)", (r2(U19B["blocks"]["RP3_3.2"]["Y"] / U19B["blocks"]["U1_3.2"]["Y"]), str(U19B["blocks"]["RP3_3.2"]["n"])),
      r"within a ratio of ${}$, so the denser", "U19B_RESULT"),
-    ("§4", "U19b: networks per model", (str(min(U19B["blocks"]["RP3_3.2"]["n"], U19B["blocks"]["U1_3.2"]["n"])),), r"(four networks per model at $512^3$, not independently audited)" if min(U19B["blocks"]["RP3_3.2"]["n"], U19B["blocks"]["U1_3.2"]["n"]) == 4 else "?", "U19B_RESULT"),
+    ("§4", "U19b: networks per model", (str(min(U19B["blocks"]["RP3_3.2"]["n"], U19B["blocks"]["U1_3.2"]["n"])),), r"(four networks per model at $512^3$; the $\RP$ collapse analysis was re-checked by an independent re-implementation, while the U(1) control and the networks themselves were not audited)" if min(U19B["blocks"]["RP3_3.2"]["n"], U19B["blocks"]["U1_3.2"]["n"]) == 4 else "?", "U19B_RESULT"),
 ]
 
 # Set-up or literature uses of numbers that are also results (so they are not in SETUP); matched as fragments.
@@ -242,6 +242,7 @@ CONTEXT = [
     r"with the $\approx30$ snapshots per run used for all production networks",
     r"about $30\%$ in large U(1) simulations",
     r"His $\zeta$ is our $\xi$ (string length from pierced plaquettes with the same factor $2/3$, times $t^2/V$)",
+    r"nothing here extrapolates to cosmological $\ell\approx80$--$90$",         # the collapse in the whale preprint (v5 \S F: ell ~ 80 at the lower edge, ~94 at F_0)
     r"(Claude Opus 5.5, Anthropic)",                                              # model version required by the APS AI policy
 ]
 
